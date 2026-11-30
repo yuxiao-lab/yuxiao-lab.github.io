@@ -878,8 +878,9 @@ main { flex: 1; width: 100%; }
 /* Reserve the same subtitle space on Gallery without adding placeholder text. */
 .gallery-intro { padding-bottom: calc(17px + 14px + 1.62rem); }
 
-.publication-list .journal-highlight { display: block; margin-top: 12px; padding: 6px 10px; border-radius: 6px; background: #fff3ca; color: #584717; }
+.publication-list .journal-highlight { display: block; margin-top: 9px; /* padding: 6px 10px; border-radius: 6px; background: #fff3ca; */ color: #1a1a2e; }
 .publication-list .journal-highlight a { color: inherit; }
+.publication-list .journal-highlight strong { font-weight: normal; /* font-weight: bold; */ }
 .gallery-open { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .gallery-dialog { width: min(960px, 95vw); height: min(820px, 94dvh); max-height: 94dvh; padding: 64px 16px 76px; border: 0; border-radius: 10px; background: var(--surface); }
 .gallery-dialog::backdrop { background: rgba(20, 20, 30, .82); }
