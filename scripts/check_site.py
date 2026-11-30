@@ -20,7 +20,7 @@ class References(HTMLParser):
 
 
 def check(root):
-    for name in ['index', 'research', 'publications', 'software', 'people', 'teaching', 'gallery']:
+    for name in ['index', 'research', 'publications', 'software', 'people', 'gallery']:
         path = root / (name + '.html')
         page = path.read_text(encoding='utf-8')
         if '{{' in page:
@@ -34,7 +34,7 @@ def check(root):
     for reference in re.findall(r'url\("([^"]+)"\)', css.read_text(encoding='utf-8')):
         if not (css.parent / reference).is_file():
             raise ValueError(f'{css}: missing {reference}')
-    print('Checked seven pages: no unresolved template fields or missing local files.')
+    print('Checked six pages: no unresolved template fields or missing local files.')
 
 
 if __name__ == '__main__':

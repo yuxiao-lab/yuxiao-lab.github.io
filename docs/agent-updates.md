@@ -136,3 +136,5 @@ assets. CI builds PRs and deploys main, and regenerates student-year snapshots
 each September. It does not commit generated HTML back to the repository.
 Include data, assets and generated pages together for local updates. Local tests,
 caches and `_site/` are ignored. Commit/push/PR actions require task authorization.
+
+Teaching is temporarily unpublished. To restore it, uncomment its navigation links, add teaching back to the build and check page lists, and rebuild. The course data and template remain available.
